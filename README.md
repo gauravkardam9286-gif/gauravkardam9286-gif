@@ -1,29 +1,29 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=GAURAV%20KARDAM&fontSize=45&fontColor=ffffff&desc=ECE%20%7C%20Embedded%20Systems%20%7C%20VLSI&descAlignY=60" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0f2027,50:203a43,100:00c9a7&height=220&text=GAURAV%20KARDAM&fontSize=50&fontColor=00ffd5&desc=Where%20Circuits%20Meet%20Code&descAlignY=72" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&center=true&vCenter=true&width=500&lines=Learning+hardware+and+software;Exploring+Embedded+Systems+and+VLSI" alt="Typing text"/>
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&size=20&color=00C9A7&center=true&vCenter=true&width=600&lines=%3E+Booting+ECE+Engineer...;%3E+Loading+C+%2B+Python...;%3E+Target%3A+Embedded+%26+VLSI" alt="Typing text"/>
 
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://gaurav-portfolio-three-orpin.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/gauravkardam9286/)
-[![LeetCode](https://img.shields.io/badge/LEETCODE-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/u/gauravleetcoder/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-00C9A7?style=for-the-badge&logo=vercel&logoColor=black)](https://gaurav-portfolio-three-orpin.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/gauravkardam9286/)
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/gauravleetcoder/)
 
-![Views](https://komarev.com/ghpvc/?username=gauravkardam9286-gif&label=PROFILE+VIEWS)
-![Followers](https://img.shields.io/github/followers/gauravkardam9286-gif?label=FOLLOWERS)
-
-![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
-![Python](https://img.shields.io/badge/PYTHON-3776AB?style=flat-square&logo=python&logoColor=white)
-![Arduino](https://img.shields.io/badge/ARDUINO-00878F?style=flat-square&logo=arduino&logoColor=white)
-![VLSI](https://img.shields.io/badge/VLSI-8A2BE2?style=flat-square)
+## ⚙️ Tech Arsenal
+<img src="https://skillicons.dev/icons?i=c,cpp,python,arduino,git,github,vscode&theme=dark" alt="Tech icons"/>
 
 </div>
 
-## 👨‍💻 About Me
-I'm **Gaurav Kardam**, a second-year **B.Tech ECE** student at RKGIT (AKTU), learning to connect hardware with software.
+## 🧠 System Info
+```yaml
+name: Gaurav Kardam
+degree: B.Tech ECE (2nd Year)
+college: RKGIT, AKTU
+learning: [Python, Embedded Systems]
+exploring: [VLSI, Verilog, Robotics]
+```
 
-- 🔭 Learning: Python and Embedded Systems
-- 🌱 Exploring: VLSI, Verilog and Robotics
-
-## 🛠️ Projects
-- **Smart Cooling Helmet** (in progress): Arduino Uno, DHT22, cooling fan
-- **Sensor Experiments** (in progress): sensors, LCD, LEDs
+## 🚀 Project Lab
+<details>
+<summary><b>🪖 Smart Cooling Helmet</b> (in progress)</summary>
+<br>
+Temperature-aware cooling using
