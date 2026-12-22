@@ -1,19 +1,46 @@
-# Hi, I'm Gaurav Kardam 👋
+```c
+#include <gaurav.h>
 
-**B.Tech ECE Student at RKGIT (AKTU) | Python Learner | Embedded Systems Enthusiast**
+int main(void) {
+    char *name    = "Gaurav Kardam";
+    char *branch  = "B.Tech ECE, 2nd Year";
+    char *college = "RKGIT, AKTU";
+    char *goal    = "Embedded Systems + VLSI";
 
-🌐 [Portfolio](https://gaurav-portfolio-three-orpin.vercel.app/) · 💼 [LinkedIn](https://www.linkedin.com/in/gauravkardam9286/) · 🧩 [LeetCode](https://leetcode.com/u/gauravleetcoder/)
+    while (1) {
+        learn();
+        build();
+        debug();
+    }
+}
+```
 
-## About Me
-- 🎓 Second-year Electronics and Communication Engineering student
-- 🔭 Learning Python and Embedded Systems
-- 🌱 Exploring VLSI, Verilog, Semiconductors and Robotics
+## ⚡ Signal Status
 
-## Skills
-- **Programming:** C, Python (learning), Embedded C/C++
-- **Embedded:** Arduino Uno, Microcontrollers, Sensor Interfacing
-- **Electronics:** Digital Electronics, Basic Circuit Design
+| Module | Status |
+|:--|:--|
+| C | 🟢 Practicing |
+| Python | 🟡 Learning |
+| Arduino & Sensors | 🟡 Building |
+| VLSI & Verilog | 🔵 Exploring |
 
-## Projects
-- **Smart Cooling Helmet** (in progress): Arduino Uno, DHT22, MOSFET-controlled fan
-- **Sensor-Based Electronics Experiments** (in progress): sensors, LCD, LEDs
+## 🔌 My Circuit
+
+```mermaid
+flowchart LR
+    A[C] --> B[Python]
+    B --> C[Arduino]
+    C --> D[Embedded Systems]
+    D --> E[VLSI]
+```
+
+## 🛠️ On My Workbench
+
+| Project | Parts | State |
+|:--|:--|:--|
+| Smart Cooling Helmet | Arduino, DHT22, Fan | 🔧 In progress |
+| Sensor Experiments | Sensors, LCD, LEDs | 🔧 In progress |
+
+## 📡 Connect
+
+`TX →` [Portfolio](https://gaurav-portfolio-three-orpin.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/gauravkardam9286/) · [LeetCode](https://leetcode.com/u/gauravleetcoder/)
