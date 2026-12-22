@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Gaurav Kardam 👋
 
-<!--
-**gauravkardam9286-gif/gauravkardam9286-gif** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**B.Tech ECE Student at RKGIT (AKTU) | Python Learner | Embedded Systems Enthusiast**
 
-Here are some ideas to get you started:
+🌐 [Portfolio](https://gaurav-portfolio-three-orpin.vercel.app/) · 💼 [LinkedIn](https://www.linkedin.com/in/gauravkardam9286/) · 🧩 [LeetCode](https://leetcode.com/u/gauravleetcoder/)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About Me
+- 🎓 Second-year Electronics and Communication Engineering student
+- 🔭 Learning Python and Embedded Systems
+- 🌱 Exploring VLSI, Verilog, Semiconductors and Robotics
+
+## Skills
+- **Programming:** C, Python (learning), Embedded C/C++
+- **Embedded:** Arduino Uno, Microcontrollers, Sensor Interfacing
+- **Electronics:** Digital Electronics, Basic Circuit Design
+
+## Projects
+- **Smart Cooling Helmet** (in progress): Arduino Uno, DHT22, MOSFET-controlled fan
+- **Sensor-Based Electronics Experiments** (in progress): sensors, LCD, LEDs
